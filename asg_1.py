@@ -1,0 +1,1 @@
+print("My name is Owen Nicholas Widjaja and my favorite programming language is Python.")
